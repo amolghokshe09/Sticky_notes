@@ -1,0 +1,8 @@
+{
+  "id": "local.sticky",
+  "type": "command",
+  "text": "",
+  "tooltip": "Sticky Notes · Left: saved-notes manager · Right: new note",
+  "onClick": "sticky-panel --manager",
+  "onRightClick": "sticky-panel --new"
+}
